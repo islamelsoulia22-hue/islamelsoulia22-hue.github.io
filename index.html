@@ -17,6 +17,8 @@
 <script src="script.js" defer></script>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
+<div id="spotlight" aria-hidden="true"></div>
 <a class="skip" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
 
 <header class="site-head">
@@ -32,7 +34,11 @@
       <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
       <button class="lang" id="lang-toggle" type="button" aria-label="Switch language to Arabic">عربي</button>
     </nav>
+    <p class="now-line" id="now-line"
+       data-en="Building Flutter apps at Yad Technology|Teaching programming at Academy Plus|Open to Flutter and mobile roles"
+       data-ar="أبني تطبيقات Flutter في Yad Technology|بدرّس البرمجة في Academy Plus|متاح لفرص Flutter والموبايل"><span class="now-dot" aria-hidden="true"></span><span class="now-text" id="now-text">Building Flutter apps at Yad Technology</span></p>
   </div>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 </header>
 
 <main id="main">
@@ -85,37 +91,41 @@
       <ol class="projects">
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z"/><path d="M3 8.5 12 13l9-4.5M12 13v7"/></svg></div>
             <h3 data-en="Warehouse and Inventory Management" data-ar="إدارة المخازن والجرد">Warehouse and Inventory Management</h3>
             <p class="stack">Flutter · Dart · Clean Architecture</p>
             <p class="src"><a href="https://github.com/islamelsoulia22-hue/erp-system" target="_blank" rel="noopener"><span data-en="Source" data-ar="الكود">Source</span> &#8599;</a></p>
           </div>
           <div class="project-body">
-            <p data-en="A business application for warehouse operations and stocktaking. Purchasing, sales and customer workflows, barcode-oriented stock operations, and stock and transaction tracking, all in one app. It is the project where the layering matters most: business rules, data access and screens are kept apart so a new workflow does not spread across the codebase." data-ar="تطبيق أعمال لعمليات المخازن والجرد. دورات الشراء والبيع والعملاء، وعمليات مخزون معتمدة على الباركود، وتتبع الأرصدة والحركات في تطبيق واحد. وهو المشروع اللي التقسيم الطبقي فيه أهم حاجة: قواعد العمل والوصول للبيانات والشاشات منفصلين، فأي دورة جديدة مش بتتفرّق على الكود كله.">A business application for warehouse operations and stocktaking. Purchasing, sales and customer workflows, barcode-oriented stock operations, and stock and transaction tracking, all in one app. It is the project where the layering matters most: business rules, data access and screens are kept apart so a new workflow does not spread across the codebase.</p>
+            <p data-en="A business application for warehouse operations and stocktaking: purchasing, sales and customer workflows, barcode-oriented stock operations, and stock and transaction tracking in one app. It is the project where the layering matters most, since business rules, data access and screens are kept apart so a new workflow does not spread across the codebase." data-ar="تطبيق أعمال لعمليات المخازن والجرد: دورات الشراء والبيع والعملاء، وعمليات مخزون معتمدة على الباركود، وتتبع الأرصدة والحركات في تطبيق واحد. وهو المشروع اللي التقسيم الطبقي فيه أهم حاجة، لأن قواعد العمل والوصول للبيانات والشاشات منفصلين، فأي دورة جديدة مش بتتفرّق على الكود كله.">A business application for warehouse operations and stocktaking: purchasing, sales and customer workflows, barcode-oriented stock operations, and stock and transaction tracking in one app. It is the project where the layering matters most, since business rules, data access and screens are kept apart so a new workflow does not spread across the codebase.</p>
           </div>
         </li>
 
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
             <h3 data-en="Hyper Cashier, point of sale" data-ar="نقطة بيع Hyper Cashier">Hyper Cashier, point of sale</h3>
             <p class="stack">Flutter · Dart · Bluetooth printing</p>
           </div>
           <div class="project-body">
-            <p data-en="A cashier app for a shop counter: product and barcode workflows, sales transactions, invoice generation, and receipt printing over Bluetooth. The interesting part is the device layer, where a sale has to finish and print even when the printer drops mid-transaction." data-ar="تطبيق كاشير لكاونتر محل: شغل الأصناف والباركود، وعمليات البيع، وإصدار الفواتير، وطباعة الإيصالات بالبلوتوث. والجزء المهم فيه هو التعامل مع الجهاز، حيث البيعة لازم تخلص وتطبع حتى لو الطابعة قطعت في نص العملية.">A cashier app for a shop counter: product and barcode workflows, sales transactions, invoice generation, and receipt printing over Bluetooth. The interesting part is the device layer, where a sale has to finish and print even when the printer drops mid-transaction.</p>
+            <p data-en="A cashier app for a shop counter: product and barcode workflows, sales transactions, invoice generation, and receipt printing over Bluetooth. The device layer is the real work here, because a sale has to finish and print even when the printer drops mid-transaction." data-ar="تطبيق كاشير لكاونتر محل: شغل الأصناف والباركود، وعمليات البيع، وإصدار الفواتير، وطباعة الإيصالات بالبلوتوث. والشغل الحقيقي فيه هو طبقة الجهاز، لأن البيعة لازم تخلص وتطبع حتى لو الطابعة قطعت في نص العملية.">A cashier app for a shop counter: product and barcode workflows, sales transactions, invoice generation, and receipt printing over Bluetooth. The device layer is the real work here, because a sale has to finish and print even when the printer drops mid-transaction.</p>
           </div>
         </li>
 
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-5 3 3 4-6"/></svg></div>
             <h3 data-en="Sales CBR" data-ar="Sales CBR">Sales CBR</h3>
             <p class="stack">Flutter · Firebase · Clean Architecture</p>
           </div>
           <div class="project-body">
-            <p data-en="An app for managing the sales activities of a company's sales employees. Built on Firebase with the codebase split along Clean Architecture lines: separate data, domain and presentation layers, and state handled through Bloc rather than inside the widgets." data-ar="تطبيق لإدارة نشاط موظفي المبيعات في شركة. مبني على Firebase والكود مقسّم على أساس Clean Architecture: طبقات بيانات ودومين وعرض منفصلة، والحالة بتتدار بـ Bloc مش جوّه الويدجتس.">An app for managing the sales activities of a company's sales employees. Built on Firebase with the codebase split along Clean Architecture lines: separate data, domain and presentation layers, and state handled through Bloc rather than inside the widgets.</p>
+            <p data-en="An app for managing the sales activities of a company's sales employees, built on Firebase with the codebase split along Clean Architecture lines: separate data, domain and presentation layers, and state handled through Bloc rather than inside the widgets." data-ar="تطبيق لإدارة نشاط موظفي المبيعات في شركة، مبني على Firebase والكود مقسّم على أساس Clean Architecture: طبقات بيانات ودومين وعرض منفصلة، والحالة بتتدار بـ Bloc مش جوّه الويدجتس.">An app for managing the sales activities of a company's sales employees, built on Firebase with the codebase split along Clean Architecture lines: separate data, domain and presentation layers, and state handled through Bloc rather than inside the widgets.</p>
           </div>
         </li>
 
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 16v-4M12 16v-7M17 16v-3"/></svg></div>
             <h3 data-en="Operations dashboard, Arabic RTL" data-ar="داشبورد تشغيل بالعربي">Operations dashboard, Arabic RTL</h3>
             <p class="stack">JavaScript · Supabase · PostgreSQL RLS</p>
             <p class="src"><a href="https://github.com/islamelsoulia22-hue/sanad-dashboard" target="_blank" rel="noopener"><span data-en="Source" data-ar="الكود">Source</span> &#8599;</a></p>
@@ -127,16 +137,18 @@
 
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
             <h3 data-en="E-Commerce app" data-ar="تطبيق تجارة إلكترونية">E-Commerce app</h3>
             <p class="stack">Flutter · Firebase · Firestore</p>
           </div>
           <div class="project-body">
-            <p data-en="A cross-platform store app with Firebase authentication, real-time data and cloud storage for products and images. Written to share one codebase between Android and iOS rather than building each platform twice." data-ar="تطبيق متجر متعدد المنصات، فيه تسجيل دخول بـ Firebase وبيانات لحظية وتخزين سحابي للمنتجات والصور. مكتوب بحيث كود واحد يخدم Android وiOS بدل ما كل منصة تتبني لوحدها.">A cross-platform store app with Firebase authentication, real-time data and cloud storage for products and images. Written to share one codebase between Android and iOS rather than building each platform twice.</p>
+            <p data-en="A cross-platform store app with Firebase authentication, real-time data and cloud storage for products and images, written so one codebase serves Android and iOS instead of building each platform twice." data-ar="تطبيق متجر متعدد المنصات، فيه تسجيل دخول بـ Firebase وبيانات لحظية وتخزين سحابي للمنتجات والصور، ومكتوب بحيث كود واحد يخدم Android وiOS بدل ما كل منصة تتبني لوحدها.">A cross-platform store app with Firebase authentication, real-time data and cloud storage for products and images, written so one codebase serves Android and iOS instead of building each platform twice.</p>
           </div>
         </li>
 
         <li class="project">
           <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></div>
             <h3 data-en="Real-time chat" data-ar="شات لحظي">Real-time chat</h3>
             <p class="stack">Flutter · Firestore · Auth</p>
           </div>
@@ -144,21 +156,31 @@
             <p data-en="A chat app built around Firebase authentication and Firestore message synchronisation, where messages have to arrive and stay in order without the client polling for them." data-ar="تطبيق شات مبني على تسجيل الدخول بـ Firebase ومزامنة الرسائل عبر Firestore، والرسائل لازم توصل وتحافظ على ترتيبها من غير ما العميل يفضل يسأل السيرفر.">A chat app built around Firebase authentication and Firestore message synchronisation, where messages have to arrive and stay in order without the client polling for them.</p>
           </div>
         </li>
+
+        <li class="project">
+          <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></div>
+            <h3 data-en="Notes and student management" data-ar="ملاحظات وإدارة طلاب">Notes and student management</h3>
+            <p class="stack">Flutter · Sqflite · Local storage</p>
+          </div>
+          <div class="project-body">
+            <p data-en="Two small offline-first apps: task management that keeps working with no connection, and an academic tracker for progress, schedules and assignments. The point of both is the local database, where the screen reads and writes SQLite directly and stays correct when the app is closed mid-edit." data-ar="تطبيقين صغيرين يعملوا أوفلاين: إدارة مهام شغالة من غير إنترنت، وتطبيق تتبع أكاديمي للتقدم والجداول والواجبات. والهدف في الاتنين هو قاعدة البيانات المحلية، حيث الشاشة بتقرأ وتكتب على SQLite مباشرة وتفضل صح لو التطبيق اتقفل في نص التعديل.">Two small offline-first apps: task management that keeps working with no connection, and an academic tracker for progress, schedules and assignments. The point of both is the local database, where the screen reads and writes SQLite directly and stays correct when the app is closed mid-edit.</p>
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project-head">
+            <div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a4 4 0 0 1 4-4 5 5 0 0 1 9.6 1.2A3.4 3.4 0 0 1 17 20H8a4 4 0 0 1-4-4z"/><path d="M8 5v2M5 7l1.4 1.4M11 7 9.6 8.4"/></svg></div>
+            <h3 data-en="News and weather" data-ar="أخبار وطقس">News and weather</h3>
+            <p class="stack">Flutter · REST APIs · Location</p>
+          </div>
+          <div class="project-body">
+            <p data-en="Two API-driven apps: a news reader and a live weather app, both built on REST calls with asynchronous JSON handling, loading and error states, and location services for local weather." data-ar="تطبيقين معتمدين على واجهات برمجية: قارئ أخبار وتطبيق طقس مباشر، والاتنين مبنيين على استدعاءات REST مع التعامل مع JSON غير المتزامن وحالات التحميل والخطأ، وخدمات الموقع لطقس المنطقة.">Two API-driven apps: a news reader and a live weather app, both built on REST calls with asynchronous JSON handling, loading and error states, and location services for local weather.</p>
+          </div>
+        </li>
       </ol>
 
-      <div class="also">
-        <p class="sec-label"><span data-en="Also built" data-ar="كمان اتعمل">Also built</span></p>
-        <ul>
-          <li>
-            <strong data-en="Notes and student management apps" data-ar="تطبيقات ملاحظات وإدارة طلاب">Notes and student management apps</strong>
-            <span data-en="Task management with offline storage, and an academic tracker for progress, schedules and assignments. Flutter and Sqflite." data-ar="إدارة مهام بتخزين أوفلاين، وتطبيق تتبع أكاديمي للتقدم والجداول والواجبات. Flutter وSqflite.">Task management with offline storage, and an academic tracker for progress, schedules and assignments. Flutter and Sqflite.</span>
-          </li>
-          <li>
-            <strong data-en="News and weather apps" data-ar="تطبيقات أخبار وطقس">News and weather apps</strong>
-            <span data-en="REST API consumption, asynchronous JSON handling, live weather and location services. Flutter." data-ar="استهلاك REST APIs، والتعامل مع JSON غير المتزامن، وطقس مباشر وخدمات موقع. Flutter.">REST API consumption, asynchronous JSON handling, live weather and location services. Flutter.</span>
-          </li>
-        </ul>
-      </div>
+      
     </div>
   </section>
 
