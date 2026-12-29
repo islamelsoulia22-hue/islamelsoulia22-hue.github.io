@@ -5,12 +5,12 @@
   var toggle = document.getElementById("lang-toggle");
   var metaDesc = document.querySelector('meta[name="description"]');
   var titles = {
-    en: "Islam Madyan — Flutter & Android Developer",
-    ar: "إسلام مدين — مطوّر Flutter وAndroid"
+    en: "Islam Madyn — Flutter Developer & Instructor",
+    ar: "إسلام مدين — مطوّر Flutter ومدرّب برمجة"
   };
   var descs = {
-    en: "Islam Madyan is a Flutter and Android developer in Cairo. Offline-first apps, handheld inventory tools, LAN sync, label printing and Supabase backends.",
-    ar: "إسلام مدين، مطوّر Flutter وAndroid في القاهرة. تطبيقات تعمل بدون إنترنت، أدوات جرد على أجهزة يدوية، مزامنة على الشبكة المحلية، طباعة ملصقات، وباك إند على Supabase."
+    en: "Islam Madyn is a Flutter developer and programming instructor in Cairo. Cross-platform apps with Clean Architecture, Bloc and Firebase, and teaching programming at Academy Plus.",
+    ar: "إسلام مدين، مطوّر Flutter ومدرّب برمجة في القاهرة. تطبيقات متعددة المنصات بـ Clean Architecture وBloc وFirebase، وتدريس البرمجة في Academy Plus."
   };
 
   function apply(lang) {

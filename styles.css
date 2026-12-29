@@ -515,3 +515,60 @@ html[dir="rtl"] .contact h2 { letter-spacing: 0; }
   body { background: #fff; }
   .card { break-inside: avoid; }
 }
+
+/* ---------- content blocks ---------- */
+
+.card-link { margin: 14px 0 0; font-size: 14px; }
+.card-link a { font-weight: 600; text-decoration: none; }
+.card-link a::after { content: " \2197"; }
+
+.also { margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--line); }
+.also h3 {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8a918c;
+}
+html[dir="rtl"] .also h3 { letter-spacing: 0; }
+.also ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 26px;
+}
+.also li { font-size: 14.8px; color: var(--ink-soft); }
+.also strong { display: block; margin-bottom: 3px; font-size: 15.5px; color: var(--ink); }
+
+.entry-list {
+  margin: 8px 0 0;
+  padding-inline-start: 18px;
+  font-size: 14.8px;
+  color: var(--ink-soft);
+}
+.entry-list li { margin-bottom: 6px; }
+#experience .timeline { max-width: 840px; }
+.entry.plain { padding-bottom: 0; }
+.entry.plain::before { display: none; }
+
+.contact-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  justify-content: center;
+  margin: 26px 0 0;
+  padding: 0;
+  font-size: 14.5px;
+}
+.contact-links a { color: var(--ink-soft); text-decoration: none; }
+.contact-links a:hover { color: var(--accent-ink); }
+.contact-links span { color: #8a918c; }
+
+@media (max-width: 640px) {
+  .also ul { grid-template-columns: 1fr; }
+  .contact-links { gap: 14px; }
+}
